@@ -88,8 +88,8 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </div></section>
 <section class="body"><div class="wrap">
 <div class="lead"><h2 class="disp">Keep your seats warm</h2><p>Tell us a little about your team. We&rsquo;ll set up a time to walk through the pilot with you. No long contract.</p></div>
-<!-- To receive submissions: create a free form at formspree.io and replace YOUR_FORM_ID below. Until then, the form opens an email to help@seatkeepr.com. -->
-<form id="sales-form" class="cform" action="https://formspree.io/f/YOUR_FORM_ID" method="POST" aria-label="Pilot program sign-up">
+<!-- Submissions are received and emailed by Formspree. -->
+<form id="sales-form" class="cform" action="https://formspree.io/f/xbgovjoj" method="POST" aria-label="Pilot program sign-up">
 <input class="trap" type="text" name="_gotcha" tabindex="-1" autocomplete="off" aria-hidden="true">
 <label for="s-email">Work email<input id="s-email" name="email" type="email" autocomplete="email" required></label>
 <label for="s-role">Your role<select id="s-role" name="role" required><option value="">Choose one</option><option>Group sales</option><option>Ticket sales leadership</option><option>Membership or season tickets</option><option>Other</option></select></label>
@@ -102,6 +102,7 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 <div class="full end">
 <button type="submit" class="btn disp">Save my seat</button>
 <p class="form-msg" id="form-msg" role="status"></p>
+<p class="small">We use your answers to reply to you. <a href="https://app.seatkeepr.com/privacy">Privacy policy</a></p>
 <p class="small">Already a customer? <a href="/contact/support/">Get support</a></p>
 </div>
 </form>
@@ -116,18 +117,10 @@ a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{ou
 </footer>
 
 <script>
-// Sends through Formspree once an ID is set. Until then it opens an email with the answers filled in.
+// Sends the form through Formspree without leaving the page.
 document.getElementById("sales-form").addEventListener("submit", async function (e) {
   e.preventDefault();
   var form = e.target, msg = document.getElementById("form-msg"), btn = form.querySelector("button");
-  if (form.action.indexOf("YOUR_FORM_ID") !== -1) {
-    var body = [["email", "Work email"], ["first_name", "First name"], ["last_name", "Last name"], ["role", "Role"], ["team", "Team or venue"], ["phone", "Phone"], ["groups", "Groups last season"], ["message", "Message"]]
-      .filter(function (p) { return form.elements[p[0]].value.trim(); })
-      .map(function (p) { return p[1] + ": " + form.elements[p[0]].value.trim(); }).join("\r\n");
-    location.href = "mailto:help@seatkeepr.com?subject=" + encodeURIComponent("Pilot program: " + form.elements.team.value.trim()) + "&body=" + encodeURIComponent(body);
-    msg.textContent = "Not sent yet. Press send in the email that opens. If nothing opens, write to help@seatkeepr.com.";
-    return;
-  }
   btn.disabled = true; msg.textContent = "Sending…";
   try {
     var res = await fetch(form.action, { method: "POST", body: new FormData(form), headers: { Accept: "application/json" } });
