@@ -1,0 +1,118 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Support | Seatkeepr</title>
+<meta name="description" content="Get help with Seatkeepr. Email help@seatkeepr.com.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 64 64%22 role=%22img%22 aria-label=%22Seatkeepr%22%3E %3Crect width=%2264%22 height=%2264%22 rx=%2214%22 fill=%22%230B0E12%22/%3E %3Crect x=%225%22 y=%2217%22 width=%2216%22 height=%2220%22 rx=%223%22 fill=%22%235E6874%22/%3E %3Crect x=%224%22 y=%2240%22 width=%2218%22 height=%226%22 rx=%221.5%22 fill=%22%235E6874%22/%3E %3Crect x=%2224%22 y=%2217%22 width=%2216%22 height=%2220%22 rx=%223%22 fill=%22%236FA8FF%22/%3E %3Crect x=%2223%22 y=%2240%22 width=%2218%22 height=%226%22 rx=%221.5%22 fill=%22%236FA8FF%22/%3E %3Crect x=%2243%22 y=%2217%22 width=%2216%22 height=%2220%22 rx=%223%22 fill=%22%235E6874%22/%3E %3Crect x=%2242%22 y=%2240%22 width=%2218%22 height=%226%22 rx=%221.5%22 fill=%22%235E6874%22/%3E %3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Big+Shoulders+Display:wght@700;800;900&family=Montserrat:wght@800&family=Source+Sans+3:wght@400;500;600&family=DM+Mono:wght@400;500&display=swap">
+<style>
+:root{--black:#0b0e12;--panel:#12171e;--panel2:#19202a;--line-d:#262f3b;--edge:#3a4452;--ink:#0d1117;--white:#ffffff;--silver:#c9d1da;--titanium:#8b95a1;--mute-d:#9aa6b4;--mute:#5a6573;--ground:#eef1f4;--line:#d0d7df;--blue:#1f5fbf;--blue-l:#6fa8ff;--bar-ink:#e9eef4}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+body{margin:0;background:var(--white);color:var(--ink);font-family:"Source Sans 3","Segoe UI",system-ui,sans-serif;font-size:18px;line-height:1.55}
+a{color:var(--blue)}a:hover{color:#174a96}
+a:focus-visible,button:focus-visible,input:focus-visible,select:focus-visible{outline:2px solid var(--blue-l);outline-offset:2px}
+.disp{font-family:"Big Shoulders Display","Arial Narrow",Impact,sans-serif;text-transform:uppercase}
+.mono{font-family:"DM Mono",ui-monospace,Menlo,monospace}
+.wrap{max-width:1200px;margin:0 auto;padding-left:max(24px,env(safe-area-inset-left));padding-right:max(24px,env(safe-area-inset-right))}
+.h1{font-size:clamp(52px,9vw,84px)}
+.h2{font-size:clamp(40px,6vw,60px)}
+.h2b{font-size:clamp(42px,6.5vw,64px)}
+.sr-only{position:absolute;width:1px;height:1px;padding:0;margin:-1px;overflow:hidden;clip:rect(0,0,0,0);border:0}
+.form-msg{margin:0;font-size:15px;color:var(--blue-l)}
+.band{background:var(--black);color:var(--silver)}
+.band .wrap{padding-top:96px;padding-bottom:104px;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,400px),1fr));gap:24px 72px;align-items:center}
+.band h1{margin:0;font-weight:900;line-height:.95;color:#fff}
+.band p{margin:0;font-size:20px;max-width:46ch}
+.body{background:var(--ground)}
+.body .wrap{padding-top:80px;padding-bottom:104px}
+.lead{text-align:center;max-width:640px;margin:0 auto 48px;display:flex;flex-direction:column;gap:14px}
+.lead h2{margin:0;font-weight:900;line-height:1;font-size:clamp(36px,5vw,50px)}
+.lead p{margin:0;font-size:19px;color:var(--mute)}
+.cform{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:20px 24px}
+.cform label{display:flex;flex-direction:column;gap:6px;font-size:16px;font-weight:500}
+.cform label span{font-weight:400;color:var(--mute)}
+.cform input,.cform select,.cform textarea{font:inherit;font-weight:400;font-size:17px;color:var(--ink);background:#fff;border:1px solid #8b95a1;border-radius:8px;padding:13px 14px;width:100%}
+.cform textarea{resize:vertical;min-height:120px}
+.cform textarea:focus-visible,.cform input:focus-visible,.cform select:focus-visible{outline:2px solid var(--blue);outline-offset:1px}
+.full{grid-column:1/-1}
+.cform .trap{display:none}
+.end{display:flex;flex-direction:column;align-items:center;gap:14px;text-align:center}
+.end .form-msg{color:var(--ink);min-height:1.5em}
+.btn{display:inline-block;background:var(--black);color:#fff;text-decoration:none;font-weight:800;font-size:20px;letter-spacing:.07em;padding:15px 34px;border:0;border-radius:6px;cursor:pointer;min-height:48px}
+.btn:hover{background:var(--blue);color:#fff}
+.small{margin:0;font-size:16px;color:var(--mute)}
+.pair{max-width:980px;margin:0 auto;display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr));gap:24px}
+.card{background:#fff;border:1px solid var(--line);border-radius:12px;padding:36px;display:flex;flex-direction:column;gap:14px;align-items:flex-start}
+.card h2,.card h3{margin:0;font-weight:900;font-size:36px;line-height:1}
+.card p{margin:0;color:var(--mute)}
+.card .btn{margin-top:auto}
+.mail{font-size:clamp(28px,6vw,46px);font-weight:600;line-height:1.1;overflow-wrap:anywhere}
+.mailbox{display:flex;flex-direction:column;align-items:center;gap:24px;margin-bottom:72px;text-align:center}
+.acts{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+.btn.alt{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 2px var(--ink)}
+.btn.alt:hover{background:var(--black);color:#fff}
+.card ul{margin:0;padding-left:20px;color:var(--mute);display:flex;flex-direction:column;gap:6px}
+@media (max-width:700px){.cform{grid-template-columns:minmax(0,1fr)}.band .wrap{padding-top:56px;padding-bottom:60px}.body .wrap{padding-top:56px;padding-bottom:72px}.card{padding:26px}}
+</style>
+</head>
+<body>
+
+<header style="background: #0b0e12; border-bottom: 1px solid #1d2430">
+<nav aria-label="Main" class="wrap" style="padding-top: 18px; padding-bottom: 18px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="/" style="display: flex; align-items: center; gap: 12px; text-decoration: none" aria-label="Seatkeepr home">
+<svg width="57" height="40" viewBox="0 0 120 84" aria-hidden="true"><rect x="5" y="14" width="30" height="36" rx="5" fill="#5E6874"></rect><rect x="3" y="54" width="34" height="7" rx="1.5" fill="#5E6874"></rect><rect x="8" y="61" width="4" height="14" fill="#3A4452"></rect><rect x="28" y="61" width="4" height="14" fill="#3A4452"></rect><rect x="45" y="14" width="30" height="36" rx="5" fill="#6FA8FF"></rect><rect x="43" y="54" width="34" height="7" rx="1.5" fill="#6FA8FF"></rect><rect x="48" y="61" width="4" height="14" fill="#8B95A1"></rect><rect x="68" y="61" width="4" height="14" fill="#8B95A1"></rect><rect x="85" y="14" width="30" height="36" rx="5" fill="#5E6874"></rect><rect x="83" y="54" width="34" height="7" rx="1.5" fill="#5E6874"></rect><rect x="88" y="61" width="4" height="14" fill="#3A4452"></rect><rect x="108" y="61" width="4" height="14" fill="#3A4452"></rect></svg>
+<span style="font-family: 'Montserrat', 'Helvetica Neue', sans-serif; font-weight: 800; font-size: 32px; line-height: 1; letter-spacing: -0.03em; color: #ffffff">seat<span style="color: #c9d1da">keepr</span></span>
+</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 14px 24px">
+<a href="/#what" style="color: #c9d1da; text-decoration: none; font-size: 16px">What it does</a>
+<a href="/#how" style="color: #c9d1da; text-decoration: none; font-size: 16px">How it works</a>
+<a href="/season/" style="color: #c9d1da; text-decoration: none; font-size: 16px">One group's year</a>
+<a href="/#why" style="color: #c9d1da; text-decoration: none; font-size: 16px">Why Seatkeepr</a>
+<a href="/contact/" aria-current="true" style="color: #6fa8ff; text-decoration: none; font-size: 16px">Contact</a>
+<a href="https://app.seatkeepr.com/login" style="color: #c9d1da; text-decoration: none; font-size: 16px">Log in</a>
+<a href="/#demo" class="disp" style="background: #6fa8ff; color: #0b0e12; text-decoration: none; font-weight: 800; font-size: 17px; letter-spacing: 0.07em; padding: 11px 20px; border-radius: 6px">Join the pilot</a>
+</div>
+</nav>
+</header>
+
+<main>
+<section class="band"><div class="wrap">
+<h1 class="disp h1">Get support</h1>
+<p>Stuck on something, or found something wrong? Email us and we&rsquo;ll help.</p>
+</div></section>
+<section class="body"><div class="wrap">
+<div class="mailbox">
+<h2 class="disp" style="margin:0;font-weight:900;line-height:1;font-size:clamp(36px,5vw,50px)">Email us</h2>
+<a class="mail" href="mailto:help@seatkeepr.com">help@seatkeepr.com</a>
+<div class="acts"><a class="btn disp" href="mailto:help@seatkeepr.com?subject=Seatkeepr%20support">Write an email</a><button type="button" class="btn alt disp" id="copy">Copy address</button></div>
+<p class="form-msg" id="copy-msg" role="status" style="color:#0d1117"></p>
+</div>
+<div class="pair">
+<div class="card"><h3 class="disp">What to include</h3><ul><li>Your team&rsquo;s name</li><li>The page you were on and what you expected</li><li>A screenshot, if you have one</li></ul><p>Please don&rsquo;t send passwords.</p></div>
+<div class="card"><h3 class="disp">Not a customer yet?</h3><p>Questions about the pilot program go to sales.</p><a class="btn disp" href="/contact/sales/">Contact sales</a></div>
+</div>
+</div></section>
+</main>
+
+<footer style="background: #05070a; color: #8f9aa8; border-top: 1px solid #1d2430">
+<div class="wrap" style="padding-top: 28px; padding-bottom: 28px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 15px">
+<span style="font-family: 'Montserrat', 'Helvetica Neue', sans-serif; font-weight: 800; font-size: 22px; line-height: 1; letter-spacing: -0.03em; color: #ffffff">seat<span style="color: #c9d1da">keepr</span></span>
+<span style="display: flex; flex-wrap: wrap; gap: 8px 24px"><a href="/contact/sales/" style="color: #c9d1da">Contact sales</a><a href="/contact/support/" style="color: #c9d1da">Support</a><span>© 2026 Seatkeepr · New York, NY</span></span>
+</div>
+</footer>
+
+<script>
+document.getElementById("copy").addEventListener("click", async function () {
+  var msg = document.getElementById("copy-msg");
+  try { await navigator.clipboard.writeText("help@seatkeepr.com"); msg.textContent = "Address copied."; }
+  catch (err) { msg.textContent = "Couldn't copy. Select the address above instead."; }
+});
+</script>
+</body>
+</html>
